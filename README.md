@@ -1,11 +1,3 @@
-# wise_parents_bot
-baby-ai-bot/
-│
-├── bot.py
-├── requirements.txt
-├── Procfile
-├── runtime.txt
-└── .env.example
 import os
 import asyncio
 
@@ -106,10 +98,3 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-aiogram==3.22.0
-openai>=1.99.0
-worker: python bot.py
-python-3.11.9
-BOT_TOKEN=YOUR_BOT_TOKEN
-OPENAI_API_KEY=YOUR_OPENAI_API_KEY
-
